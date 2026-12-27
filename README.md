@@ -29,18 +29,3 @@ Variable binaire x(t,o) : option o (variante, vitesse) choisie sur le tronçon t
 Limite : le CO₂ est proportionnel au carburant, leurs deux poids mesurent donc la même chose.
 Les variantes de route sont prédéfinies (pas de routage météo libre).
 
-## Publier
-1. Créer un dépôt vide `smart-maritime` sur github.com.
-2. Dans ce dossier : `git remote add origin https://github.com/VOTRE_NOM/smart-maritime.git`
-   puis `git push -u origin main`.
-3. Sur share.streamlit.io : Create app, choisir le dépôt, branche `main`, fichier `app.py`, Deploy.
-
-## Neo4j (facultatif)
-Créer une base gratuite Neo4j Aura, puis dans Streamlit (Settings > Secrets) :
-
-    [neo4j]
-    uri = "neo4j+s://xxxx.databases.neo4j.io"
-    user = "neo4j"
-    password = "..."
-
-Utiliser les identifiants fournis par Aura. Le graphe est créé automatiquement. Sans secrets, l’application utilise NetworkX.
